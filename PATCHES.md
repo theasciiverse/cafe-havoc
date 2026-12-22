@@ -66,3 +66,11 @@ the top on playing it with av.
   PATCHES.md, the licences).
 - `asciiverse/record-preview.sh`: the 100x30 catalog preview, with hub's
   castrec.py.
+
+## Windows ARM64
+
+- v20160311-av.5 adds a native Windows ARM64 build (aarch64-pc-windows-gnu),
+  cross-built like the x64 one, with llvm-mingw 20261202 (pinned by
+  sha256) in place of apt's MinGW-w64; no source change.
+- macOS archives in v20160311-av.5 are carried over unchanged from v20160311-av.4 (Mac
+  runners oversubscribed; no Mac-side change).
